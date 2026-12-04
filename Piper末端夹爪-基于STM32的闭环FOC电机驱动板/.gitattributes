@@ -1,0 +1,8 @@
+*.eprj2 binary
+*.pdf binary
+*.zip binary
+*.SLDASM binary
+*.SLDPRT binary
+*.STEP -text -diff
+*.STL -text -diff
+*.png binary

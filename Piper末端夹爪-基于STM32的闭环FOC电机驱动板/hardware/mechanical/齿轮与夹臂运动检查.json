@@ -1,0 +1,511 @@
+{
+  "closed_deg": -8.625,
+  "open_deg": 30,
+  "positions": [
+    {
+      "left_deg": -8.625,
+      "right_deg": 8.625,
+      "arm_clearance_mm": 0.4002920144592643
+    },
+    {
+      "left_deg": -8.23875,
+      "right_deg": 8.23875,
+      "arm_clearance_mm": 0.9073456704614671
+    },
+    {
+      "left_deg": -7.8525,
+      "right_deg": 7.8525,
+      "arm_clearance_mm": 1.415721454218101
+    },
+    {
+      "left_deg": -7.4662500000000005,
+      "right_deg": 7.4662500000000005,
+      "arm_clearance_mm": 1.925396262380609
+    },
+    {
+      "left_deg": -7.08,
+      "right_deg": 7.08,
+      "arm_clearance_mm": 2.4363469325657334
+    },
+    {
+      "left_deg": -6.69375,
+      "right_deg": 6.69375,
+      "arm_clearance_mm": 2.948550244408139
+    },
+    {
+      "left_deg": -6.3075,
+      "right_deg": 6.3075,
+      "arm_clearance_mm": 3.461982920615654
+    },
+    {
+      "left_deg": -5.921250000000001,
+      "right_deg": 5.921250000000001,
+      "arm_clearance_mm": 3.976621628027168
+    },
+    {
+      "left_deg": -5.535,
+      "right_deg": 5.535,
+      "arm_clearance_mm": 4.4924429786729405
+    },
+    {
+      "left_deg": -5.14875,
+      "right_deg": 5.14875,
+      "arm_clearance_mm": 5.00942353083755
+    },
+    {
+      "left_deg": -4.7625,
+      "right_deg": 4.7625,
+      "arm_clearance_mm": 5.527539790125154
+    },
+    {
+      "left_deg": -4.37625,
+      "right_deg": 4.37625,
+      "arm_clearance_mm": 6.046768210527254
+    },
+    {
+      "left_deg": -3.99,
+      "right_deg": 3.99,
+      "arm_clearance_mm": 6.5670851954927105
+    },
+    {
+      "left_deg": -3.60375,
+      "right_deg": 3.60375,
+      "arm_clearance_mm": 7.088467099000129
+    },
+    {
+      "left_deg": -3.2175000000000002,
+      "right_deg": 3.2175000000000002,
+      "arm_clearance_mm": 7.610890226632433
+    },
+    {
+      "left_deg": -2.83125,
+      "right_deg": 2.83125,
+      "arm_clearance_mm": 8.134330836653696
+    },
+    {
+      "left_deg": -2.4450000000000003,
+      "right_deg": 2.4450000000000003,
+      "arm_clearance_mm": 8.65876514108808
+    },
+    {
+      "left_deg": -2.05875,
+      "right_deg": 2.05875,
+      "arm_clearance_mm": 9.184169306800882
+    },
+    {
+      "left_deg": -1.6725000000000003,
+      "right_deg": 1.6725000000000003,
+      "arm_clearance_mm": 9.710519456581672
+    },
+    {
+      "left_deg": -1.28625,
+      "right_deg": 1.28625,
+      "arm_clearance_mm": 10.237791670229356
+    },
+    {
+      "left_deg": -0.9000000000000004,
+      "right_deg": 0.9000000000000004,
+      "arm_clearance_mm": 10.765961985639287
+    },
+    {
+      "left_deg": -0.5137499999999999,
+      "right_deg": 0.5137499999999999,
+      "arm_clearance_mm": 11.29500639989219
+    },
+    {
+      "left_deg": -0.1274999999999995,
+      "right_deg": 0.1274999999999995,
+      "arm_clearance_mm": 11.82490087034502
+    },
+    {
+      "left_deg": 0.25874999999999915,
+      "right_deg": -0.25874999999999915,
+      "arm_clearance_mm": 12.00018355119802
+    },
+    {
+      "left_deg": 0.6449999999999996,
+      "right_deg": -0.6449999999999996,
+      "arm_clearance_mm": 12.001140544113575
+    },
+    {
+      "left_deg": 1.03125,
+      "right_deg": -1.03125,
+      "arm_clearance_mm": 12.002915502669707
+    },
+    {
+      "left_deg": 1.4175000000000004,
+      "right_deg": -1.4175000000000004,
+      "arm_clearance_mm": 12.005508346202687
+    },
+    {
+      "left_deg": 1.8037500000000009,
+      "right_deg": -1.8037500000000009,
+      "arm_clearance_mm": 12.008918956879661
+    },
+    {
+      "left_deg": 2.1899999999999995,
+      "right_deg": -2.1899999999999995,
+      "arm_clearance_mm": 12.013147179704019
+    },
+    {
+      "left_deg": 2.57625,
+      "right_deg": -2.57625,
+      "arm_clearance_mm": 12.018192822522408
+    },
+    {
+      "left_deg": 2.9625000000000004,
+      "right_deg": -2.9625000000000004,
+      "arm_clearance_mm": 12.01943114196029
+    },
+    {
+      "left_deg": 3.348750000000001,
+      "right_deg": -3.348750000000001,
+      "arm_clearance_mm": 12.014202998468688
+    },
+    {
+      "left_deg": 3.7349999999999994,
+      "right_deg": -3.7349999999999994,
+      "arm_clearance_mm": 12.009792226988994
+    },
+    {
+      "left_deg": 4.12125,
+      "right_deg": -4.12125,
+      "arm_clearance_mm": 12.006199027970567
+    },
+    {
+      "left_deg": 4.5075,
+      "right_deg": -4.5075,
+      "arm_clearance_mm": 12.003423564707814
+    },
+    {
+      "left_deg": 4.893750000000001,
+      "right_deg": -4.893750000000001,
+      "arm_clearance_mm": 12.001465963332812
+    },
+    {
+      "left_deg": 5.279999999999999,
+      "right_deg": -5.279999999999999,
+      "arm_clearance_mm": 12.000326312809577
+    },
+    {
+      "left_deg": 5.66625,
+      "right_deg": -5.66625,
+      "arm_clearance_mm": 12.000004664930003
+    },
+    {
+      "left_deg": 6.0525,
+      "right_deg": -6.0525,
+      "arm_clearance_mm": 12.000501034311505
+    },
+    {
+      "left_deg": 6.438750000000001,
+      "right_deg": -6.438750000000001,
+      "arm_clearance_mm": 12.001815398396374
+    },
+    {
+      "left_deg": 6.824999999999999,
+      "right_deg": -6.824999999999999,
+      "arm_clearance_mm": 12.003947697452785
+    },
+    {
+      "left_deg": 7.21125,
+      "right_deg": -7.21125,
+      "arm_clearance_mm": 12.006897834577515
+    },
+    {
+      "left_deg": 7.5975,
+      "right_deg": -7.5975,
+      "arm_clearance_mm": 12.010665675700379
+    },
+    {
+      "left_deg": 7.983750000000001,
+      "right_deg": -7.983750000000001,
+      "arm_clearance_mm": 12.015251049590255
+    },
+    {
+      "left_deg": 8.370000000000001,
+      "right_deg": -8.370000000000001,
+      "arm_clearance_mm": 12.020653747862923
+    },
+    {
+      "left_deg": 8.756250000000001,
+      "right_deg": -8.756250000000001,
+      "arm_clearance_mm": 12.017046472050053
+    },
+    {
+      "left_deg": 9.142499999999998,
+      "right_deg": -9.142499999999998,
+      "arm_clearance_mm": 12.012175405797493
+    },
+    {
+      "left_deg": 9.528749999999999,
+      "right_deg": -9.528749999999999,
+      "arm_clearance_mm": 12.008121803701641
+    },
+    {
+      "left_deg": 9.915,
+      "right_deg": -9.915,
+      "arm_clearance_mm": 12.004885849980127
+    },
+    {
+      "left_deg": 10.30125,
+      "right_deg": -10.30125,
+      "arm_clearance_mm": 12.00246769169221
+    },
+    {
+      "left_deg": 10.6875,
+      "right_deg": -10.6875,
+      "arm_clearance_mm": 12.000867438732099
+    },
+    {
+      "left_deg": 11.07375,
+      "right_deg": -11.07375,
+      "arm_clearance_mm": 12.000085163823947
+    },
+    {
+      "left_deg": 11.46,
+      "right_deg": -11.46,
+      "arm_clearance_mm": 12.000120902518567
+    },
+    {
+      "left_deg": 11.846250000000001,
+      "right_deg": -11.846250000000001,
+      "arm_clearance_mm": 12.000974653191802
+    },
+    {
+      "left_deg": 12.232500000000002,
+      "right_deg": -12.232500000000002,
+      "arm_clearance_mm": 12.002646377044591
+    },
+    {
+      "left_deg": 12.618749999999999,
+      "right_deg": -12.618749999999999,
+      "arm_clearance_mm": 12.00513599810476
+    },
+    {
+      "left_deg": 13.004999999999999,
+      "right_deg": -13.004999999999999,
+      "arm_clearance_mm": 12.008443403230437
+    },
+    {
+      "left_deg": 13.39125,
+      "right_deg": -13.39125,
+      "arm_clearance_mm": 12.012568442115224
+    },
+    {
+      "left_deg": 13.7775,
+      "right_deg": -13.7775,
+      "arm_clearance_mm": 12.017510927295021
+    },
+    {
+      "left_deg": 14.16375,
+      "right_deg": -14.16375,
+      "arm_clearance_mm": 12.020149085215978
+    },
+    {
+      "left_deg": 14.55,
+      "right_deg": -14.55,
+      "arm_clearance_mm": 12.014817794384037
+    },
+    {
+      "left_deg": 14.936250000000001,
+      "right_deg": -14.936250000000001,
+      "arm_clearance_mm": 12.01030384762435
+    },
+    {
+      "left_deg": 15.322500000000002,
+      "right_deg": -15.322500000000002,
+      "arm_clearance_mm": 12.006607450075109
+    },
+    {
+      "left_deg": 15.708749999999998,
+      "right_deg": -15.708749999999998,
+      "arm_clearance_mm": 12.003728769720636
+    },
+    {
+      "left_deg": 16.095,
+      "right_deg": -16.095,
+      "arm_clearance_mm": 12.001667937383745
+    },
+    {
+      "left_deg": 16.48125,
+      "right_deg": -16.48125,
+      "arm_clearance_mm": 12.000425046719833
+    },
+    {
+      "left_deg": 16.8675,
+      "right_deg": -16.8675,
+      "arm_clearance_mm": 12.00000015421257
+    },
+    {
+      "left_deg": 17.25375,
+      "right_deg": -17.25375,
+      "arm_clearance_mm": 12.000393279171375
+    },
+    {
+      "left_deg": 17.64,
+      "right_deg": -17.64,
+      "arm_clearance_mm": 12.001604403730523
+    },
+    {
+      "left_deg": 18.02625,
+      "right_deg": -18.02625,
+      "arm_clearance_mm": 12.003633472849954
+    },
+    {
+      "left_deg": 18.4125,
+      "right_deg": -18.4125,
+      "arm_clearance_mm": 12.006480394317776
+    },
+    {
+      "left_deg": 18.79875,
+      "right_deg": -18.79875,
+      "arm_clearance_mm": 12.010145038754473
+    },
+    {
+      "left_deg": 19.185,
+      "right_deg": -19.185,
+      "arm_clearance_mm": 12.014627239618745
+    },
+    {
+      "left_deg": 19.57125,
+      "right_deg": -19.57125,
+      "arm_clearance_mm": 12.019926793215113
+    },
+    {
+      "left_deg": 19.9575,
+      "right_deg": -19.9575,
+      "arm_clearance_mm": 12.017719354671042
+    },
+    {
+      "left_deg": 20.34375,
+      "right_deg": -20.34375,
+      "arm_clearance_mm": 12.012745128294808
+    },
+    {
+      "left_deg": 20.73,
+      "right_deg": -20.73,
+      "arm_clearance_mm": 12.008588340183998
+    },
+    {
+      "left_deg": 21.11625,
+      "right_deg": -21.11625,
+      "arm_clearance_mm": 12.005249179245588
+    },
+    {
+      "left_deg": 21.5025,
+      "right_deg": -21.5025,
+      "arm_clearance_mm": 12.00272779722912
+    },
+    {
+      "left_deg": 21.88875,
+      "right_deg": -21.88875,
+      "arm_clearance_mm": 12.001024308719856
+    },
+    {
+      "left_deg": 22.275,
+      "right_deg": -22.275,
+      "arm_clearance_mm": 12.00013879113353
+    },
+    {
+      "left_deg": 22.66125,
+      "right_deg": -22.66125,
+      "arm_clearance_mm": 12.000071284712861
+    },
+    {
+      "left_deg": 23.0475,
+      "right_deg": -23.0475,
+      "arm_clearance_mm": 12.000821792525711
+    },
+    {
+      "left_deg": 23.433750000000003,
+      "right_deg": -23.433750000000003,
+      "arm_clearance_mm": 12.00239028046493
+    },
+    {
+      "left_deg": 23.82,
+      "right_deg": -23.82,
+      "arm_clearance_mm": 12.004776677249943
+    },
+    {
+      "left_deg": 24.206249999999997,
+      "right_deg": -24.206249999999997,
+      "arm_clearance_mm": 12.007980874429947
+    },
+    {
+      "left_deg": 24.5925,
+      "right_deg": -24.5925,
+      "arm_clearance_mm": 12.012002726388879
+    },
+    {
+      "left_deg": 24.978749999999998,
+      "right_deg": -24.978749999999998,
+      "arm_clearance_mm": 12.016842050352004
+    },
+    {
+      "left_deg": 25.365000000000002,
+      "right_deg": -25.365000000000002,
+      "arm_clearance_mm": 12.020880044846173
+    },
+    {
+      "left_deg": 25.75125,
+      "right_deg": -25.75125,
+      "arm_clearance_mm": 12.015445610533433
+    },
+    {
+      "left_deg": 26.137500000000003,
+      "right_deg": -26.137500000000003,
+      "arm_clearance_mm": 12.010828491761593
+    },
+    {
+      "left_deg": 26.52375,
+      "right_deg": -26.52375,
+      "arm_clearance_mm": 12.007028898357518
+    },
+    {
+      "left_deg": 26.909999999999997,
+      "right_deg": -26.909999999999997,
+      "arm_clearance_mm": 12.004047002995321
+    },
+    {
+      "left_deg": 27.29625,
+      "right_deg": -27.29625,
+      "arm_clearance_mm": 12.00188294118847
+    },
+    {
+      "left_deg": 27.682499999999997,
+      "right_deg": -27.682499999999997,
+      "arm_clearance_mm": 12.000536811283652
+    },
+    {
+      "left_deg": 28.06875,
+      "right_deg": -28.06875,
+      "arm_clearance_mm": 12.000008674456296
+    },
+    {
+      "left_deg": 28.455,
+      "right_deg": -28.455,
+      "arm_clearance_mm": 12.000298554707804
+    },
+    {
+      "left_deg": 28.841250000000002,
+      "right_deg": -28.841250000000002,
+      "arm_clearance_mm": 12.00140643886445
+    },
+    {
+      "left_deg": 29.2275,
+      "right_deg": -29.2275,
+      "arm_clearance_mm": 12.003332276577977
+    },
+    {
+      "left_deg": 29.613750000000003,
+      "right_deg": -29.613750000000003,
+      "arm_clearance_mm": 12.00607598032788
+    },
+    {
+      "left_deg": 30.0,
+      "right_deg": -30.0,
+      "arm_clearance_mm": 12.009637425425417
+    }
+  ]
+}
