@@ -37,7 +37,7 @@ U1 给 VM_MOTOR 充电，PGD 有效后经 Q4、Q6 释放 U2 RT/SD。LM5008A 以 
 
 ### 3.2 接收 PiPER 命令
 
-TCAN3413 将 CANH/CANL 转为 FDCAN RX。J6 装机配置下 JP1、JP5 均开路，TXD 由收发器侧 R29 拉到隐性，STM32 同时配置监听。沿用已验证 V21 固件对 J6 的 0x417 目标和 0x427 控制帧处理作为协议实现依据。V3 固件复核帧长、有效条件、失联和动作使能状态，之后才将合法目标交给位置环。[TI TCAN3413](https://www.ti.com/lit/ds/symlink/tcan3413.pdf) · [V21 J6 固件](../../Piper末端夹爪-42步进驱动板/firmware/V21_PiPER_J6_Auto_Jog/main/main.c#L116)
+TCAN3413 将 CANH/CANL 转为 FDCAN RX。J6 装机配置下 JP1、JP5 均开路，TXD 由收发器侧 R29 拉到隐性，STM32 同时配置监听。沿用已验证 V21 固件对 J6 的 0x417 目标和 0x427 控制帧处理作为协议实现依据。V3 固件复核帧长、有效条件、失联和动作使能状态，之后才将合法目标交给位置环。[TI TCAN3413](https://www.ti.com/lit/ds/symlink/tcan3413.pdf) · [V21 J6 固件](../../Piper末端夹爪-基于TMC2209的步进电机驱动板/firmware/V21_PiPER_J6_Auto_Jog/main/main.c#L116)
 
 ### 3.3 两相功率驱动、电流环与制动
 

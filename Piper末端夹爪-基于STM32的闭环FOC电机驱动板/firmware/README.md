@@ -14,4 +14,4 @@ V3 用独立 24 V 限流电源供电，烧录时断开 J2 电机线。已验证�
 
 PiPER 联调时保持 JP5 开路。断电后核对 J1 的 CANH 到 U8.7、CANL 到 U8.6、GND 到板地，PiPER 的 +24 V 不接入 V3 的独立电源。V3 作为已端接总线的支路时，JP1 保持开路。 [J1 转接与实测](../docs/V3_PiPER_J6台架联调_2026-12-16.md)
 
-协议与早期调试参考 [V21 J6 点动固件](../../Piper末端夹爪-42步进驱动板/firmware/V21_PiPER_J6_Auto_Jog/) 和 [V21 AS5600 检查固件](../../Piper末端夹爪-42步进驱动板/firmware/V21_AS5600_Check/)。
+协议与早期调试参考 [V21 J6 点动固件](../../Piper末端夹爪-基于TMC2209的步进电机驱动板/firmware/V21_PiPER_J6_Auto_Jog/) 和 [V21 AS5600 检查固件](../../Piper末端夹爪-基于TMC2209的步进电机驱动板/firmware/V21_AS5600_Check/)。
