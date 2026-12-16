@@ -1,0 +1,6 @@
+LR_FLASH 0x08000000 0x00020000 {
+    ER_FLASH 0x08000000 0x00020000 {
+        startup.o (.vectors, +FIRST)
+        .ANY (+RO)
+    }
+}
